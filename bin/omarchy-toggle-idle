@@ -1,0 +1,13 @@
+#!/bin/bash
+
+if pgrep -x hypridle >/dev/null; then
+  pkill -x hypridle
+  notify-send "Stop locking computer when idle"
+else
+<<<<<<< HEAD
+  uwsm-app -- hypridle >/dev/null 2>&1 &
+=======
+  uwsm app -- hypridle >/dev/null 2>&1 &
+>>>>>>> 2775048b (everything)
+  notify-send "Now locking computer when idle"
+fi

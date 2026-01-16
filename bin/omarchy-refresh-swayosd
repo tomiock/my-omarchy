@@ -1,0 +1,10 @@
+#!/bin/bash
+
+<<<<<<< HEAD
+# Overwrite the user configs for swayosd (controls on-screen feedback for changing volume/songs etc) with the Omarchy defaults and restart the service.
+
+=======
+>>>>>>> 2775048b (everything)
+omarchy-refresh-config swayosd/config.toml
+omarchy-refresh-config swayosd/style.css
+omarchy-restart-swayosd

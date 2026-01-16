@@ -1,0 +1,8 @@
+#!/bin/bash
+
+# Ensure Waybar icon offering the available update is removed
+pkill -RTMIN+7 waybar
+<<<<<<< HEAD
+exit 0
+=======
+>>>>>>> 2775048b (everything)

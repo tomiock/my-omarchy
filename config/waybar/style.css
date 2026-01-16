@@ -1,0 +1,118 @@
+@import "../omarchy/current/theme/waybar.css";
+
+* {
+  background-color: @background;
+  color: @foreground;
+
+  border: none;
+  border-radius: 0;
+  min-height: 0;
+<<<<<<< HEAD
+  font-family: 'JetBrainsMono Nerd Font';
+=======
+  font-family: CaskaydiaMono Nerd Font;
+>>>>>>> 2775048b (everything)
+  font-size: 12px;
+}
+
+.modules-left {
+  margin-left: 8px;
+}
+
+.modules-right {
+  margin-right: 8px;
+}
+
+#workspaces button {
+  all: initial;
+  padding: 0 6px;
+  margin: 0 1.5px;
+  min-width: 9px;
+}
+
+#workspaces button.empty {
+  opacity: 0.5;
+}
+
+<<<<<<< HEAD
+#cpu,
+#battery,
+=======
+#tray,
+#cpu,
+#battery,
+#network,
+#bluetooth,
+>>>>>>> 2775048b (everything)
+#pulseaudio,
+#custom-omarchy,
+#custom-screenrecording-indicator,
+#custom-update {
+  min-width: 12px;
+  margin: 0 7.5px;
+}
+
+<<<<<<< HEAD
+#tray {
+  margin-right: 16px;
+}
+
+#bluetooth {
+  margin-right: 17px;
+}
+
+#network {
+  margin-right: 13px;
+}
+
+#custom-expand-icon {
+  margin-right: 18px;
+=======
+#custom-expand-icon {
+  margin-right: 7px;
+>>>>>>> 2775048b (everything)
+}
+
+tooltip {
+  padding: 2px;
+}
+
+#custom-update {
+  font-size: 10px;
+}
+
+#clock {
+  margin-left: 8.75px;
+}
+
+.hidden {
+  opacity: 0;
+}
+
+#custom-screenrecording-indicator {
+  min-width: 12px;
+<<<<<<< HEAD
+  margin-left: 5px;
+  font-size: 10px;
+  padding-bottom: 1px;
+=======
+  margin-left: 8.75px;
+  font-size: 10px;
+>>>>>>> 2775048b (everything)
+}
+
+#custom-screenrecording-indicator.active {
+  color: #a55555;
+}
+<<<<<<< HEAD
+
+#custom-voxtype {
+  min-width: 12px;
+  margin: 0 0 0 7.5px;
+}
+
+#custom-voxtype.recording {
+  color: #a55555;
+}
+=======
+>>>>>>> 2775048b (everything)

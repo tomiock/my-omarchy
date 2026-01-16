@@ -1,0 +1,13 @@
+[Unit]
+Description=Omarchy Battery Monitor Check
+After=graphical-session.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/share/omarchy/bin/omarchy-battery-monitor
+<<<<<<< HEAD
+Environment=DISPLAY=:0
+LogLevelMax=warning
+=======
+Environment=DISPLAY=:0
+>>>>>>> 2775048b (everything)

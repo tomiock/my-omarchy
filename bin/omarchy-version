@@ -1,0 +1,7 @@
+#!/bin/bash
+<<<<<<< HEAD
+cat $OMARCHY_PATH/version
+=======
+
+git -C "$OMARCHY_PATH" describe --tags $(git -C "$OMARCHY_PATH" rev-list --tags --max-count=1)
+>>>>>>> 2775048b (everything)

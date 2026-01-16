@@ -1,0 +1,230 @@
+<<<<<<< HEAD
+# Omarchy core package list installed via install/packaging/base.sh
+=======
+# Omarchy core package list installed via install/packages.sh
+>>>>>>> 2775048b (everything)
+# This file is also used by the ISO builder when determining needs
+
+1password-beta
+1password-cli
+<<<<<<< HEAD
+aether
+alacritty
+asdcontrol
+avahi
+bash-completion
+bat
+bluetui
+bolt
+brightnessctl
+btop
+=======
+alacritty
+asdcontrol-git
+avahi
+bash-completion
+bat
+blueberry
+brightnessctl
+btop
+cargo
+>>>>>>> 2775048b (everything)
+clang
+cups
+cups-browsed
+cups-filters
+cups-pdf
+docker
+docker-buildx
+docker-compose
+<<<<<<< HEAD
+dotnet-runtime-9.0
+dust
+evince
+exfatprogs
+expac
+=======
+dust
+evince
+>>>>>>> 2775048b (everything)
+eza
+fastfetch
+fcitx5
+fcitx5-gtk
+fcitx5-qt
+fd
+ffmpegthumbnailer
+fontconfig
+fzf
+<<<<<<< HEAD
+ghostty
+=======
+>>>>>>> 2775048b (everything)
+github-cli
+gnome-calculator
+gnome-keyring
+gnome-themes-extra
+<<<<<<< HEAD
+grim
+gpu-screen-recorder
+gum
+gvfs-mtp
+gvfs-nfs
+gvfs-smb
+hypridle
+hyprland
+hyprland-guiutils
+hyprland-preview-share-picker
+hyprlock
+hyprpicker
+=======
+gum
+gvfs-mtp
+gvfs-smb
+hypridle
+hyprland
+hyprland-qtutils
+hyprlock
+hyprpicker
+hyprshot
+>>>>>>> 2775048b (everything)
+hyprsunset
+imagemagick
+impala
+imv
+inetutils
+<<<<<<< HEAD
+inxi
+=======
+>>>>>>> 2775048b (everything)
+iwd
+jq
+kdenlive
+kvantum-qt5
+lazydocker
+lazygit
+less
+<<<<<<< HEAD
+libsecret
+libyaml
+libqalculate
+libreoffice-fresh
+=======
+libyaml
+libqalculate
+libreoffice
+>>>>>>> 2775048b (everything)
+llvm
+localsend
+luarocks
+mako
+<<<<<<< HEAD
+man-db
+=======
+man
+>>>>>>> 2775048b (everything)
+mariadb-libs
+mise
+mpv
+nautilus
+<<<<<<< HEAD
+gnome-disk-utility
+=======
+>>>>>>> 2775048b (everything)
+noto-fonts
+noto-fonts-cjk
+noto-fonts-emoji
+noto-fonts-extra
+nss-mdns
+nvim
+obs-studio
+obsidian
+omarchy-chromium
+<<<<<<< HEAD
+omarchy-nvim
+omarchy-walker
+opencode
+=======
+omarchy-lazyvim
+>>>>>>> 2775048b (everything)
+pamixer
+pinta
+playerctl
+plocate
+plymouth
+polkit-gnome
+postgresql-libs
+power-profiles-daemon
+python-gobject
+python-poetry-core
+python-terminaltexteffects
+qt5-wayland
+ripgrep
+<<<<<<< HEAD
+ruby
+rust
+satty
+sddm
+=======
+satty
+>>>>>>> 2775048b (everything)
+signal-desktop
+slurp
+spotify
+starship
+sushi
+swaybg
+swayosd
+system-config-printer
+tldr
+tree-sitter-cli
+<<<<<<< HEAD
+tobi-try
+=======
+>>>>>>> 2775048b (everything)
+ttf-cascadia-mono-nerd
+ttf-ia-writer
+ttf-jetbrains-mono-nerd
+typora
+tzupdate
+ufw
+ufw-docker
+unzip
+<<<<<<< HEAD
+usage
+uwsm
+waybar
+wayfreeze
+=======
+uwsm
+walker-bin
+waybar
+wf-recorder
+>>>>>>> 2775048b (everything)
+whois
+wireless-regdb
+wiremix
+wireplumber
+<<<<<<< HEAD
+wl-clipboard
+woff2-font-awesome
+xdg-desktop-portal-gtk
+xdg-desktop-portal-hyprland
+xdg-terminal-exec
+=======
+wl-clip-persist
+wl-clipboard
+wl-screenrec
+woff2-font-awesome
+xdg-desktop-portal-gtk
+xdg-desktop-portal-hyprland
+>>>>>>> 2775048b (everything)
+xmlstarlet
+xournalpp
+yaru-icon-theme
+yay
+<<<<<<< HEAD
+yq
+=======
+>>>>>>> 2775048b (everything)
+zoxide

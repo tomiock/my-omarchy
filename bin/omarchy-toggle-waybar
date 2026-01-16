@@ -1,0 +1,11 @@
+#!/bin/bash
+
+if pgrep -x waybar >/dev/null; then
+  pkill -x waybar
+else
+<<<<<<< HEAD
+  uwsm-app -- waybar >/dev/null 2>&1 &
+=======
+  uwsm app -- waybar >/dev/null 2>&1 &
+>>>>>>> 2775048b (everything)
+fi

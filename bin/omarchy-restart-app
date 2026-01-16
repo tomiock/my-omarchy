@@ -1,0 +1,8 @@
+#!/bin/bash
+
+pkill -x $1
+<<<<<<< HEAD
+setsid uwsm-app -- $1 >/dev/null 2>&1 &
+=======
+setsid uwsm app -- $1 >/dev/null 2>&1 &
+>>>>>>> 2775048b (everything)

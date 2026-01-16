@@ -1,0 +1,12 @@
+#!/bin/bash
+
+for dir in ~/.config/omarchy/themes/*/; do
+<<<<<<< HEAD
+  if [[ -d $dir ]] && [[ ! -L "${dir%/}" ]] && [[ -d "$dir/.git" ]]; then
+    echo "Updating: $(basename "$dir")"
+    git -C "$dir" pull
+  fi
+=======
+  [ -d "$dir" ] && [ ! -L "${dir%/}" ] && echo "Updating: $(basename "$dir")" && git -C "$dir" pull
+>>>>>>> 2775048b (everything)
+done

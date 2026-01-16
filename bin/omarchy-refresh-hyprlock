@@ -1,0 +1,8 @@
+#!/bin/bash
+
+<<<<<<< HEAD
+# Overwrite the user config for hyprlock with the Omarchy default.
+
+=======
+>>>>>>> 2775048b (everything)
+omarchy-refresh-config hypr/hyprlock.conf

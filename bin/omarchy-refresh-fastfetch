@@ -1,0 +1,8 @@
+#!/bin/bash
+
+<<<<<<< HEAD
+# Overwrite the user config for fastfetch with the Omarchy default.
+
+=======
+>>>>>>> 2775048b (everything)
+omarchy-refresh-config fastfetch/config.jsonc
