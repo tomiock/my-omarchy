@@ -10,13 +10,6 @@ if command -v zoxide &> /dev/null; then
   eval "$(zoxide init bash)"
 fi
 
-<<<<<<< HEAD
-if command -v try &> /dev/null; then
-  eval "$(try init ~/Work/tries)"
-fi
-
-=======
->>>>>>> 2775048b (everything)
 if command -v fzf &> /dev/null; then
   if [[ -f /usr/share/fzf/completion.bash ]]; then
     source /usr/share/fzf/completion.bash
